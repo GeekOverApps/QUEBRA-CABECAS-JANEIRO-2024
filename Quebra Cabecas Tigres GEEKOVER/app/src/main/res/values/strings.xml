@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Tigers Jigsaw Puzzles</string>
+
+    <string name="id_amob">ca-app-pub-7612998374418792~3739419518</string>
+    <string name="id_banner">ca-app-pub-7612998374418792/7196298851</string>
+    <string name="id_intersticial">ca-app-pub-7612998374418792/2917346335</string>
+
+    <string name="doze">12</string>
+    <string name="vinteequatro">24</string>
+    <string name="trinta">30</string>
+    <string name="trintaeseis">36</string>
+    <string name="quarentaenove">49</string>
+    <string name="cinquentaeseis">56</string>
+    <string name="sessentaequatro">64</string>
+    <string name="oitentaeum">81</string>
+    <string name="cem">100</string>
+
+
+
+    <string-array name="pecas">
+        <item>@string/doze</item>
+        <item>@string/vinteequatro</item>
+        <item>@string/trinta</item>
+        <item>@string/trintaeseis</item>
+        <item>@string/quarentaenove</item>
+        <item>@string/cinquentaeseis</item>
+        <item>@string/sessentaequatro</item>
+        <item>@string/oitentaeum</item>
+        <item>@string/cem</item>
+    </string-array>
+
+</resources>
